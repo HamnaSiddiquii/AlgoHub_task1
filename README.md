@@ -95,7 +95,7 @@ weather tool responding, and one of the search tool responding.)*
 
 ## Deployment
 
-Deployed live at: ``
+Deployed live at: `https://algoapptask1-j3qfdme4szmzgxog6cmtff.streamlit.app/`
 
 ## Tech Stack
 
