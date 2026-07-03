@@ -12,9 +12,9 @@ The agent has three tools available:
 
 | Tool | Purpose | API used |
 |------|---------|----------|
-| 🧮 Calculator | Evaluates math expressions | Local (safe AST evaluator) |
-| 🔎 Web Search | Looks up current information | DuckDuckGo (`ddgs`, no API key) |
-| 🌦️ Weather | Gets current weather for a city | Open-Meteo (free, no API key) |
+| Calculator | Evaluates math expressions | Local (safe AST evaluator) |
+| Web Search | Looks up current information | DuckDuckGo (`ddgs`, no API key) |
+| Weather | Gets current weather for a city | Open-Meteo (free, no API key) |
 
 The agent is built with **LangChain's tool-calling agent** on top of an
 OpenAI model, and served through a **Streamlit** chat interface.
