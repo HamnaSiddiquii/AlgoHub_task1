@@ -95,13 +95,13 @@ weather tool responding, and one of the search tool responding.)*
 
 ## Deployment
 
-Deployed live at: `<add your Streamlit Community Cloud link here>`
+Deployed live at: ``
 
 ## Tech Stack
 
 - Python
 - LangChain (tool-calling agent, function calling)
-- OpenAI GPT-4o-mini
+- Gemini-2.5-flash
 - Streamlit
 - DuckDuckGo Search (`ddgs`)
 - Open-Meteo API
