@@ -75,7 +75,7 @@ later weeks must be independently sourced by the intern.)
 
 1. The user types a question in the Streamlit chat box.
 2. The question is sent to a LangChain **tool-calling agent** wrapped
-   around an OpenAI chat model.
+   around an google ai studio chat model.
 3. The LLM decides — via function calling — whether it needs the
    calculator, web search, or weather tool (or none at all).
 4. The selected tool runs, and its result is passed back to the LLM.
